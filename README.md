@@ -65,4 +65,4 @@
 - [Функциональные и нефункциональные требования](docs/vision_and_scope.md) — [функциональность MVP](docs/vision_and_scope.md#section-2-1), [второй этап](docs/vision_and_scope.md#section-2-2) и [нефункциональные требования](docs/vision_and_scope.md#section-5).
 - [Пользовательские роли для MVP](docs/roles_and_permission.md) — [описание ролей](docs/roles_and_permission.md#section-3-1) и [матрица доступов и полномочий](docs/roles_and_permission.md#section-3-2).
 - [Пользовательские требования и критерии приёмки для MVP](docs/user_requirements.md).
-- [Вопросы и ответы интервью](docs/open-questions.md).
+- [Вопросы и ответы интервью](docs/open_questions.md).
