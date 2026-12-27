@@ -66,3 +66,4 @@
 - [Пользовательские роли для MVP](docs/roles_and_permission.md) — [описание ролей](docs/roles_and_permission.md#section-3-1) и [матрица доступов и полномочий](docs/roles_and_permission.md#section-3-2).
 - [Пользовательские требования и критерии приёмки для MVP](docs/user_requirements.md).
 - [Вопросы и ответы интервью](docs/open_questions.md).
+- [Сценарии использования (Use Cases)](docs/use_cases.md).
