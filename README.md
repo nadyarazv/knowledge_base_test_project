@@ -69,3 +69,4 @@
 - [Вопросы и ответы интервью](docs/open_questions.md).
 - [Сценарии использования (Use Cases)](docs/use_cases.md).
 - [BPMN диаграмма создания и публикации статьи в Базе Знаний](diagrams/BPMN_diagram_create_article.svg).
+- [BPMN диаграмма аутентификации в Базе Знаний](diagrams/BPMN_diagram_authentication.svg).
